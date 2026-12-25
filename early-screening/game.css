@@ -127,3 +127,14 @@ input.ps-progress{background:linear-gradient(to right,#3AA4ED var(--ps-progress,
 
 /* HF01-r2: challenge track remains visible above the canvas. */
 #main.crossingmode.ps-progress-track::after{position:sticky;top:0;order:-1;flex:0 0 6px;width:100%;display:block;margin-bottom:-6px}
+
+.identityframe.egg-armed{background:#183F35!important;color:#F8F7F2!important;border-color:#D7AC35!important;box-shadow:7px 7px 0 #183F35!important;transition:background .45s,color .45s,border-color .45s}.egg-armed .identitytitle{color:#F8F7F2!important}.egg-armed b{color:#D7AC35!important}.egg-direct,.egg-link{display:flex;align-items:center;gap:12px;width:100%;padding:10px;background:#183F35;color:#D7AC35;border:1px solid #D7AC35;text-decoration:none;font: bold 14px Arial;box-sizing:border-box;min-height:44px}.egg-direct{justify-content:center}.egg-link{margin-top:8px;text-align:left}.egg-link>div{flex:1}.egg-link small{display:block;color:#F8F7F2;font-size:11px;font-weight:normal;letter-spacing:0}.egg-label{font-size:10px;color:#D7AC35;letter-spacing:1px}.egg-link>span{font-size:21px}
+body.game-active{display:flex;flex-direction:column;min-height:100dvh;height:auto;padding:0;overflow-x:hidden}
+body.game-active .shell{height:auto;min-height:0;flex:1 0 auto;width:100%;padding-bottom:16px}
+body.game-active #main{overflow:visible;min-height:0;flex:1 0 auto}
+body.game-active #foot{position:static;flex:none;margin-top:auto;padding:9px}
+body.game-active:has(#main.scrollmode),body.game-active:has(#main.crossingmode){height:100dvh;overflow:hidden}
+body.game-active .shell:has(#main.scrollmode),body.game-active .shell:has(#main.crossingmode){height:auto;min-height:0;flex:1 1 0;padding-bottom:0}
+body.game-active #main.scrollmode,body.game-active #main.crossingmode{flex:1 1 0;min-height:0;overflow:hidden}
+body.game-active #main.crossingmode{overflow:auto}
+body.game-active #main > *{max-width:100%}

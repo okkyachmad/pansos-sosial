@@ -26,3 +26,4 @@ body.ps-restoring .curtain{opacity:1;pointer-events:auto}
 body.ps-restoring .curtain .wid-hinge{transform-origin:12px 33px;animation:ps-restore-clap 1.25s ease-in-out infinite}
 @keyframes ps-restore-clap{0%,65%,82%,100%{transform:rotate(0deg)}30%,50%{transform:rotate(-27deg)}74%{transform:rotate(-7deg)}}
 @media(prefers-reduced-motion:reduce){body.ps-restoring .curtain .wid-hinge{animation:none}}
+
